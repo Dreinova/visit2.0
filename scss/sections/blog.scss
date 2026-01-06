@@ -1,0 +1,43 @@
+ .blog {
+        padding: 55px 0;
+
+        h5 {
+            font-weight: 800;
+            font-size: 32px;
+            text-align: center;
+            color: #000;
+
+        }
+
+        .grid-blogs {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap:  45px 28px;
+
+            a {
+
+                img {
+                    width: 100%;
+                    height: 240px;
+                    border-radius: 20px;
+
+                }
+
+                .title {
+                    font-weight: 800;
+                    font-size: 16px;
+
+                }
+
+                .tag {
+                    background-color: #5283DC;
+                    color: #FFF;
+                    width: fit-content;
+                    position: relative;
+                    z-index: 2;
+                    border-radius: 40px;
+                    padding: 4px 15px;
+                }
+            }
+        }
+    }
