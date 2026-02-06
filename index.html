@@ -5,12 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>VisitBogota 2.0</title>
-    <script src="
-https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js
-"></script>
-    <link href="
-https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css
-" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css" rel="stylesheet">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -25,7 +21,6 @@ https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css
             <div class="container">
                 <div class="links">
                     <a href="">Banco audiovisual</a>
-                    <a href="">Stopover</a>
                 </div>
                 <div class="social">
                     <a href=""><svg width="16" height="16" viewBox="0 0 16 16" fill="none"
@@ -178,6 +173,9 @@ https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css
                             <a href="">Planifica tu viaje</a>
                         </li>
                         <li>
+                            <a href="">Stopover</a>
+                        </li>
+                        <li>
                             <a href="">Visit Conecta</a>
                         </li>
                     </ul>
@@ -186,9 +184,23 @@ https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css
         </div>
     </header>
     <main>
-        <div class="banner" style="background-image: url(img/banner.png);">
+        <div class="banner" id="banner" style="background-image: url(img/banner.png);">
+            <video id="videoBase" src="video/video.mp4" loop muted autoplay></video>
+
+            <video id="videoCampaign" src="video/videocamp.mp4" muted></video>
+
+            <button type="button" id="playcampaign">
+                <div class="campaign" id="campaign">
+                    <img src="img/playcampaign.png" alt="play" class="play">
+                    <img src="img/campaign.png" alt="campaign" id="campaignImage">
+                </div>
+            </button>
         </div>
-        <div class="planifica">
+
+
+
+
+        <div class="planifica" data-aos="fade-up">
             <form action="">
                 <h2> <svg width="25" height="25" viewBox="0 0 25 25" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <path
@@ -263,7 +275,7 @@ https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css
                 <h3>¿Qué hacer en Bogotá?</h3>
                 <h4>Explora todas las experiencias turísticas que la capital tiene para ofrecerte.</h4>
                 <ul class="grid-categories">
-                    <li>
+                    <li data-aos="zoom-in" data-aos-delay="300">
                         <a href="" style="background-image: url(img/category.jpg);">
                             <span class="title">Cultura</span>
                             <small>Museos, teatros, y patrimonio</small>
@@ -275,7 +287,7 @@ https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css
                             </small>
                         </a>
                     </li>
-                    <li>
+                    <li data-aos="zoom-in" data-aos-delay="400">
                         <a href="" style="background-image: url(img/category.jpg);">
                             <span class="title">Cultura</span>
                             <small>Museos, teatros, y patrimonio</small>
@@ -287,7 +299,7 @@ https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css
                             </small>
                         </a>
                     </li>
-                    <li>
+                    <li data-aos="zoom-in" data-aos-delay="500">
                         <a href="" style="background-image: url(img/category.jpg);">
                             <span class="title">Cultura</span>
                             <small>Museos, teatros, y patrimonio</small>
@@ -299,7 +311,7 @@ https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css
                             </small>
                         </a>
                     </li>
-                    <li>
+                    <li data-aos="zoom-in" data-aos-delay="600">
                         <a href="" style="background-image: url(img/category.jpg);">
                             <span class="title">Cultura</span>
                             <small>Museos, teatros, y patrimonio</small>
@@ -311,7 +323,7 @@ https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css
                             </small>
                         </a>
                     </li>
-                    <li>
+                    <li data-aos="zoom-in" data-aos-delay="700">
                         <a href="" style="background-image: url(img/category.jpg);">
                             <span class="title">Cultura</span>
                             <small>Museos, teatros, y patrimonio</small>
@@ -323,7 +335,7 @@ https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css
                             </small>
                         </a>
                     </li>
-                    <li>
+                    <li data-aos="zoom-in" data-aos-delay="800">
                         <a href="" style="background-image: url(img/category.jpg);">
                             <span class="title">Cultura</span>
                             <small>Museos, teatros, y patrimonio</small>
@@ -335,7 +347,7 @@ https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css
                             </small>
                         </a>
                     </li>
-                    <li>
+                    <li data-aos="zoom-in" data-aos-delay="900">
                         <a href="" style="background-image: url(img/category.jpg);">
                             <span class="title">Cultura</span>
                             <small>Museos, teatros, y patrimonio</small>
@@ -347,7 +359,7 @@ https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css
                             </small>
                         </a>
                     </li>
-                    <li>
+                    <li data-aos="zoom-in" data-aos-delay="1000">
                         <a href="" style="background-image: url(img/category.jpg);">
                             <span class="title">Cultura</span>
                             <small>Museos, teatros, y patrimonio</small>
@@ -362,7 +374,7 @@ https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css
                 </ul>
             </div>
         </div>
-        <div class="eventos">
+        <div class="eventos" data-aos="fade-right">
             <h4>Eventos de diciembre en Bogotá</h4>
             <section class="splide" aria-label="Splide Basic HTML Example">
                 <div class="splide__track">
@@ -488,159 +500,235 @@ https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css
                 </li>
             </ul>
         </div>
-        <div class="blog">
+        <div class="blog" data-aos="fade-down">
             <h5>Publicaciones recientes</h5>
             <ul class="grid-blogs container">
                 <li><a href="">
-                    <img src="img/blog.png" alt="blog title">
-                    <div class="title">
-                        Arranca Expoartesanías en Bogotá: el encuentro artesanal más importante de América Latina
-                    </div>
-                    <div class="tag">Blog</div>
-                </a></li>
+                        <div class="image">
+
+                            <img src="img/blog.png" alt="blog title">
+                        </div>
+                        <div class="title">
+                            Arranca Expoartesanías en Bogotá: el encuentro artesanal más importante de América Latina
+                        </div>
+                        <div class="tag">Blog</div>
+                    </a></li>
                 <li><a href="">
-                    <img src="img/blog.png" alt="blog title">
-                    <div class="title">
-                        Arranca Expoartesanías en Bogotá: el encuentro artesanal más importante de América Latina
-                    </div>
-                    <div class="tag">Blog</div>
-                </a></li>
+                        <div class="image">
+
+                            <img src="img/blog.png" alt="blog title">
+                        </div>
+                        <div class="title">
+                            Arranca Expoartesanías en Bogotá: el encuentro artesanal más importante de América Latina
+                        </div>
+                        <div class="tag">Blog</div>
+                    </a></li>
                 <li><a href="">
-                    <img src="img/blog.png" alt="blog title">
-                    <div class="title">
-                        Arranca Expoartesanías en Bogotá: el encuentro artesanal más importante de América Latina
-                    </div>
-                    <div class="tag">Blog</div>
-                </a></li>
+                        <div class="image">
+
+                            <img src="img/blog.png" alt="blog title">
+                        </div>
+                        <div class="title">
+                            Arranca Expoartesanías en Bogotá: el encuentro artesanal más importante de América Latina
+                        </div>
+                        <div class="tag">Blog</div>
+                    </a></li>
                 <li><a href="">
-                    <img src="img/blog.png" alt="blog title">
-                    <div class="title">
-                        Arranca Expoartesanías en Bogotá: el encuentro artesanal más importante de América Latina
-                    </div>
-                    <div class="tag">Blog</div>
-                </a></li>
+                        <div class="image">
+
+                            <img src="img/blog.png" alt="blog title">
+                        </div>
+                        <div class="title">
+                            Arranca Expoartesanías en Bogotá: el encuentro artesanal más importante de América Latina
+                        </div>
+                        <div class="tag">Blog</div>
+                    </a></li>
                 <li><a href="">
-                    <img src="img/blog.png" alt="blog title">
-                    <div class="title">
-                        Arranca Expoartesanías en Bogotá: el encuentro artesanal más importante de América Latina
-                    </div>
-                    <div class="tag">Blog</div>
-                </a></li>
+                        <div class="image">
+
+                            <img src="img/blog.png" alt="blog title">
+                        </div>
+                        <div class="title">
+                            Arranca Expoartesanías en Bogotá: el encuentro artesanal más importante de América Latina
+                        </div>
+                        <div class="tag">Blog</div>
+                    </a></li>
                 <li><a href="">
-                    <img src="img/blog.png" alt="blog title">
-                    <div class="title">
-                        Arranca Expoartesanías en Bogotá: el encuentro artesanal más importante de América Latina
-                    </div>
-                    <div class="tag">Blog</div>
-                </a></li>
+                        <div class="image">
+
+                            <img src="img/blog.png" alt="blog title">
+                        </div>
+                        <div class="title">
+                            Arranca Expoartesanías en Bogotá: el encuentro artesanal más importante de América Latina
+                        </div>
+                        <div class="tag">Blog</div>
+                    </a></li>
             </ul>
         </div>
     </main>
-<footer class="site-footer">
-  <div class="footer-container">
-    <!-- Col 1 -->
-    <div class="footer-col brand">
-      <img src="img/bogota_tu_casa.png" alt="Bogotá tu casa" class="logo" />
-      <p>
-        Descubre la capital de Colombia con experiencias únicas e inolvidables.
-      </p>
+    <footer class="site-footer">
+        <div class="footer-container">
+            <!-- Col 1 -->
+            <div class="footer-col brand">
+                <img src="img/bogota_tu_casa.png" alt="Bogotá tu casa" class="logo" />
+                <p>
+                    Descubre la capital de Colombia con experiencias únicas e inolvidables.
+                </p>
 
-      <div class="contact">
-        <h4>Contacto</h4>
-        <p>
-          Línea de atención al ciudadano<br />
-          (601) 217 0711 Ext. 1000
-        </p>
-        <p>
-          Línea de atención al turista<br />
-          01 8000 127400
-        </p>
-        <p>Atención al turista</p>
-      </div>
+                <div class="contact">
+                    <h4>Contacto</h4>
+                    <p>
+                        Línea de atención al ciudadano<br />
+                        (601) 217 0711 Ext. 1000
+                    </p>
+                    <p>
+                        Línea de atención al turista<br />
+                        01 8000 127400
+                    </p>
+                    <p>Atención al turista</p>
+                </div>
 
-      <div class="social">
-        <h4>Síguenos</h4>
-        <div class="social-icons">
-          <a href="#"></a>
-          <a href="#"></a>
-          <a href="#"></a>
-          <a href="#"></a>
+                <div class="social">
+                    <h4>Síguenos</h4>
+                    <div class="social-icons">
+                        <a href="#"></a>
+                        <a href="#"></a>
+                        <a href="#"></a>
+                        <a href="#"></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Col 2 -->
+            <div class="footer-col">
+                <h4>Qué hacer</h4>
+                <ul>
+                    <li><a href="#">Cultura</a></li>
+                    <li><a href="#">Naturaleza</a></li>
+                    <li><a href="#">Bienestar</a></li>
+                    <li><a href="#">Compras</a></li>
+                    <li><a href="#">Gastronomía</a></li>
+                    <li><a href="#">Urbano</a></li>
+                    <li><a href="#">Deportivo</a></li>
+                    <li><a href="#">Negocios</a></li>
+                    <li><a href="#">Cerca a Bogotá</a></li>
+                </ul>
+            </div>
+
+            <!-- Col 3 -->
+            <div class="footer-col">
+                <h4>Más opciones</h4>
+                <ul>
+                    <li><a href="#">Dónde dormir</a></li>
+                    <li><a href="#">Eventos</a></li>
+                    <li><a href="#">Especial cultura</a></li>
+                    <li><a href="#">Visit conecta</a></li>
+                    <li><a href="#">Banco fotográfico</a></li>
+                </ul>
+
+                <h4 class="mt">Dónde comer</h4>
+                <ul>
+                    <li><a href="#">Zonas gastronómicas</a></li>
+                    <li><a href="#">Plazas de mercado</a></li>
+                </ul>
+            </div>
+
+            <!-- Col 4 -->
+            <div class="footer-col">
+                <h4>Planifica tu viaje</h4>
+                <ul>
+                    <li><a href="#">Diseña tu itinerario</a></li>
+                    <li><a href="#">Cómo llegar a Bogotá</a></li>
+                    <li><a href="#">Cómo moverse en Bogotá</a></li>
+                    <li><a href="#">Clima</a></li>
+                    <li><a href="#">Guías útiles</a></li>
+                    <li><a href="#">Puntos de información</a></li>
+                    <li><a href="#">Información general sobre Bogotá</a></li>
+                </ul>
+            </div>
         </div>
-      </div>
-    </div>
 
-    <!-- Col 2 -->
-    <div class="footer-col">
-      <h4>Qué hacer</h4>
-      <ul>
-        <li><a href="#">Cultura</a></li>
-        <li><a href="#">Naturaleza</a></li>
-        <li><a href="#">Bienestar</a></li>
-        <li><a href="#">Compras</a></li>
-        <li><a href="#">Gastronomía</a></li>
-        <li><a href="#">Urbano</a></li>
-        <li><a href="#">Deportivo</a></li>
-        <li><a href="#">Negocios</a></li>
-        <li><a href="#">Cerca a Bogotá</a></li>
-      </ul>
-    </div>
-
-    <!-- Col 3 -->
-    <div class="footer-col">
-      <h4>Más opciones</h4>
-      <ul>
-        <li><a href="#">Dónde dormir</a></li>
-        <li><a href="#">Eventos</a></li>
-        <li><a href="#">Especial cultura</a></li>
-        <li><a href="#">Visit conecta</a></li>
-        <li><a href="#">Banco fotográfico</a></li>
-      </ul>
-
-      <h4 class="mt">Dónde comer</h4>
-      <ul>
-        <li><a href="#">Zonas gastronómicas</a></li>
-        <li><a href="#">Plazas de mercado</a></li>
-      </ul>
-    </div>
-
-    <!-- Col 4 -->
-    <div class="footer-col">
-      <h4>Planifica tu viaje</h4>
-      <ul>
-        <li><a href="#">Diseña tu itinerario</a></li>
-        <li><a href="#">Cómo llegar a Bogotá</a></li>
-        <li><a href="#">Cómo moverse en Bogotá</a></li>
-        <li><a href="#">Clima</a></li>
-        <li><a href="#">Guías útiles</a></li>
-        <li><a href="#">Puntos de información</a></li>
-        <li><a href="#">Información general sobre Bogotá</a></li>
-      </ul>
-    </div>
-  </div>
-
-  <!-- Footer bottom -->
-  <div class="footer-bottom">
-    <p>
-      2025 © Todos los derechos reservados por el Instituto Distrital de Turismo
-      de Bogotá
-    </p>
-    <ul>
-      <li><a href="#">Políticas de privacidad</a></li>
-      <li><a href="#">Términos de uso</a></li>
-      <li><a href="#">Resolución 239 del 5 de noviembre del 2021</a></li>
-      <li><a href="#">Marca ciudad</a></li>
-    </ul>
-  </div>
-</footer>
-
+        <!-- Footer bottom -->
+        <div class="footer-bottom">
+            <p>
+                2025 © Todos los derechos reservados por el Instituto Distrital de Turismo
+                de Bogotá
+            </p>
+            <ul>
+                <li><a href="#">Políticas de privacidad</a></li>
+                <li><a href="#">Términos de uso</a></li>
+                <li><a href="#">Resolución 239 del 5 de noviembre del 2021</a></li>
+                <li><a href="#">Marca ciudad</a></li>
+            </ul>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
     <script>
         new Splide('.splide', {
             type: 'loop',
             perPage: 3,
             gap: '19px',
-              focus  : 'center',
+            focus: 'center',
         }).mount();
     </script>
+<script>
+const btn = document.getElementById("playcampaign");
+
+const banner = document.getElementById("banner");
+const videoBase = document.getElementById("videoBase");
+const videoCampaign = document.getElementById("videoCampaign");
+
+const campaignImage = document.getElementById("campaignImage");
+
+let active = false;
+
+btn.addEventListener("click", () => {
+
+    if (!active) {
+        // ===== ACTIVAR CAMPAÑA =====
+
+        // Cambiar background
+        banner.style.backgroundImage = "url(img/banner.png)";
+
+        // Cambiar imagen (solo SRC)
+        campaignImage.src = "img/banner.png";
+
+        // Cambiar videos
+        videoBase.pause();
+        videoBase.style.display = "none";
+
+        videoCampaign.style.display = "block";
+        videoCampaign.currentTime = 0;
+        videoCampaign.play();
+
+        active = true;
+
+    } else {
+        // ===== VOLVER A NORMAL =====
+
+        // Restaurar background
+        banner.style.backgroundImage = "url(img/banner.png)";
+        // Restaurar imagen
+        campaignImage.src = "img/campaign.png";
+
+        // Restaurar videos
+        videoCampaign.pause();
+        videoCampaign.style.display = "none";
+
+        videoBase.style.display = "block";
+        videoBase.play();
+
+        active = false;
+    }
+
+});
+</script>
+
+
+
+
 </body>
 
 </html>

@@ -5,12 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>VisitBogota 2.0</title>
-    <script src="
-https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js
-"></script>
-    <link href="
-https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css
-" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css" rel="stylesheet">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -191,7 +187,7 @@ https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css
                 <h3>¿Qué hacer en Bogotá?</h3>
                 <h4>Explora todas las experiencias turísticas que la capital tiene para ofrecerte.</h4>
                 <ul class="grid-categories">
-                    <li>
+                    <li data-aos="zoom-in" data-aos-delay="300">
                         <a href="" style="background-image: url(img/category.jpg);">
                             <span class="title">Cultura</span>
                             <small>Museos, teatros, y patrimonio</small>
@@ -203,7 +199,7 @@ https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css
                             </small>
                         </a>
                     </li>
-                    <li>
+                    <li data-aos="zoom-in" data-aos-delay="400">
                         <a href="" style="background-image: url(img/category.jpg);">
                             <span class="title">Cultura</span>
                             <small>Museos, teatros, y patrimonio</small>
@@ -215,7 +211,7 @@ https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css
                             </small>
                         </a>
                     </li>
-                    <li>
+                    <li data-aos="zoom-in" data-aos-delay="500">
                         <a href="" style="background-image: url(img/category.jpg);">
                             <span class="title">Cultura</span>
                             <small>Museos, teatros, y patrimonio</small>
@@ -227,7 +223,7 @@ https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css
                             </small>
                         </a>
                     </li>
-                    <li>
+                    <li data-aos="zoom-in" data-aos-delay="600">
                         <a href="" style="background-image: url(img/category.jpg);">
                             <span class="title">Cultura</span>
                             <small>Museos, teatros, y patrimonio</small>
@@ -239,7 +235,7 @@ https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css
                             </small>
                         </a>
                     </li>
-                    <li>
+                    <li data-aos="zoom-in" data-aos-delay="700">
                         <a href="" style="background-image: url(img/category.jpg);">
                             <span class="title">Cultura</span>
                             <small>Museos, teatros, y patrimonio</small>
@@ -251,7 +247,7 @@ https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css
                             </small>
                         </a>
                     </li>
-                    <li>
+                    <li data-aos="zoom-in" data-aos-delay="800">
                         <a href="" style="background-image: url(img/category.jpg);">
                             <span class="title">Cultura</span>
                             <small>Museos, teatros, y patrimonio</small>
@@ -263,7 +259,7 @@ https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css
                             </small>
                         </a>
                     </li>
-                    <li>
+                    <li data-aos="zoom-in" data-aos-delay="900">
                         <a href="" style="background-image: url(img/category.jpg);">
                             <span class="title">Cultura</span>
                             <small>Museos, teatros, y patrimonio</small>
@@ -275,7 +271,7 @@ https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css
                             </small>
                         </a>
                     </li>
-                    <li>
+                    <li data-aos="zoom-in" data-aos-delay="1000">
                         <a href="" style="background-image: url(img/category.jpg);">
                             <span class="title">Cultura</span>
                             <small>Museos, teatros, y patrimonio</small>
@@ -290,7 +286,7 @@ https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css
                 </ul>
             </div>
         </div>
-        <div class="planifica-container">
+        <div class="planifica-container" data-aos="fade-right">
             <div class="planifica">
                 <form action="">
                     <h2> <svg width="25" height="25" viewBox="0 0 25 25" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -312,29 +308,29 @@ https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css
                             <input type="checkbox" id="cultura" name="intereses[]" value="cultura">
                             <label for="cultura">Cultura</label>
                         </li>
-    
+
                         <li>
                             <input type="checkbox" id="naturaleza" name="intereses[]" value="naturaleza">
                             <label for="naturaleza">Naturaleza</label>
                         </li>
-    
+
                         <li>
                             <input type="checkbox" id="bienestar" name="intereses[]" value="bienestar">
                             <label for="bienestar">Bienestar</label>
                         </li>
-    
+
                         <li>
                             <input type="checkbox" id="compras" name="intereses[]" value="compras">
                             <label for="compras">Compras</label>
                         </li>
-    
+
                         <li>
                             <input type="checkbox" id="gastronomia" name="intereses[]" value="gastronomia">
                             <label for="gastronomia">Gastronomía</label>
                         </li>
                     </ul>
                     <span>
-    
+
                         <label for="">¿Con quién viajas?</label>
                         <select name="" id="">
                             <option value="">En pareja</option>
@@ -343,12 +339,12 @@ https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css
                     <span>
                         <label for="">Salida</label>
                         <input type="date" name="" id="">
-    
+
                     </span>
                     <span>
                         <label for="">Retorno</label>
                         <input type="date" name="" id="">
-    
+
                     </span>
                     <button type="submit">
                         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -356,52 +352,70 @@ https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css
                                 d="M21 21L16.66 16.66M19 11C19 15.4183 15.4183 19 11 19C6.58172 19 3 15.4183 3 11C3 6.58172 6.58172 3 11 3C15.4183 3 19 6.58172 19 11Z"
                                 stroke="#FEF9F9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
                         </svg>
-    
+
                         Explorar
                     </button>
                 </form>
             </div>
         </div>
-        <div class="blog">
+        <div class="blog" data-aos="fade-down">
             <h5>Publicaciones recientes</h5>
             <ul class="grid-blogs container">
                 <li><a href="">
-                        <img src="img/blog.png" alt="blog title">
+                        <div class="image">
+
+                            <img src="img/blog.png" alt="blog title">
+                        </div>
                         <div class="title">
                             Arranca Expoartesanías en Bogotá: el encuentro artesanal más importante de América Latina
                         </div>
                         <div class="tag">Blog</div>
                     </a></li>
                 <li><a href="">
-                        <img src="img/blog.png" alt="blog title">
+                        <div class="image">
+
+                            <img src="img/blog.png" alt="blog title">
+                        </div>
                         <div class="title">
                             Arranca Expoartesanías en Bogotá: el encuentro artesanal más importante de América Latina
                         </div>
                         <div class="tag">Blog</div>
                     </a></li>
                 <li><a href="">
-                        <img src="img/blog.png" alt="blog title">
+                        <div class="image">
+
+                            <img src="img/blog.png" alt="blog title">
+                        </div>
                         <div class="title">
                             Arranca Expoartesanías en Bogotá: el encuentro artesanal más importante de América Latina
                         </div>
                         <div class="tag">Blog</div>
                     </a></li>
                 <li><a href="">
-                        <img src="img/blog.png" alt="blog title">
+                        <div class="image">
+
+                            <img src="img/blog.png" alt="blog title">
+                        </div>
                         <div class="title">
                             Arranca Expoartesanías en Bogotá: el encuentro artesanal más importante de América Latina
                         </div>
                         <div class="tag">Blog</div>
                     </a></li>
                 <li><a href="">
-                        <img src="img/blog.png" alt="blog title">
+                        <div class="image">
+
+                            <img src="img/blog.png" alt="blog title">
+                        </div>
                         <div class="title">
                             Arranca Expoartesanías en Bogotá: el encuentro artesanal más importante de América Latina
                         </div>
                         <div class="tag">Blog</div>
                     </a></li>
                 <li><a href="">
-                        <img src="img/blog.png" alt="blog title">
+                        <div class="image">
+
+                            <img src="img/blog.png" alt="blog title">
+                        </div>
                         <div class="title">
                             Arranca Expoartesanías en Bogotá: el encuentro artesanal más importante de América Latina
                         </div>
@@ -507,6 +521,9 @@ https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css
             </ul>
         </div>
     </footer>
+    <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
 </body>
 
 </html>

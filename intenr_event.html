@@ -5,12 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>VisitBogota 2.0</title>
-    <script src="
-https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js
-"></script>
-    <link href="
-https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css
-" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css" rel="stylesheet">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -186,17 +182,74 @@ https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css
         </div>
     </header>
     <main>
-        <div class="banner" style="background-image: url(img/naturaleza.png);">
-            <div class="text">
-                <h2>Visit Bogotá</h2>
-                <h1>Naturaleza</h1>
-                <p>
-                    Descubre la exuberante naturaleza de Bogotá y sumérgete en la aventura y explora la biodiversidad
-                    única de la región.
-                </p>
+        <div class="container">
+
+            <div class="info">
+                <div class="image">
+                    <img src="img/obra.png" alt="obra">
+                </div>
+                <div class="text">
+                    <h1>Temporada de teatro</h1>
+                    <small>Teatro La Castellana</small>
+                    <div class="date">
+                        <div class="init"><strong>6</strong><small>Dic</small></div>
+                        <span>-</span>
+                        <div class="end"><strong>16</strong><small>Dic</small></div>
+                    </div>
+                    <p>El Movistar Arena de Bogotá es el destino predilecto para los amantes de la música y los conciertos.
+                        Este moderno recinto es sede de una gran variedad de artistas, tanto internacionales como locales,
+                        convirtiéndolo en un vibrante centro de entretenimiento en la capital colombiana.</p>
+                    <p>Con una acústica excepcional y una gran capacidad, el Movistar Arena ofrece una experiencia
+                        inolvidable para todos los asistentes. Su ubicación estratégica y sus servicios de primer nivel
+                        garantizan un fácil acceso y la oportunidad de disfrutar de espectáculos de talla mundial en el
+                        corazón de Bogotá.</p>
+                    <ul>
+                        <li><strong>Recomendado para: </strong>Parejas</li>
+                        <li><strong>Zona:</strong>Norte</li>
+                        <li><strong>Localidad: </strong>Teusaquillo</li>
+                    </ul>
+                    <div class="contact">
+    
+                        <div class="flexList">
+                            <img src="img/email.png" alt="email">
+                            correo@correo.com
+                        </div>
+                        <div class="flexList">
+                            <img src="img/tel.png" alt="tel">
+                            +57 31 313 1313 13 
+                        </div>
+                    </div>
+                    <div class="buttons">
+                        <a href="" class="btn">Más información</a>
+                        <a href="" class="btn">Boletería</a>
+                    </div>
+                </div>
             </div>
+             <div class="map">
+                            <img src="img/map.png" alt="map">
+                        </div>
         </div>
-       
+        <div class="lugares">
+            <h4>Otros eventos de Teatro que te pueden interesar</h4>
+            <ul>
+                <li>
+                    <img src="img/atractivo2.png" alt="atra">
+                    <div class="title">Nombre del atractivo</div>
+                </li>
+                <li>
+                    <img src="img/atractivo2.png" alt="atra">
+                    <div class="title">Nombre del atractivo</div>
+                </li>
+                <li>
+                    <img src="img/atractivo2.png" alt="atra">
+                    <div class="title">Nombre del atractivo</div>
+                </li>
+                <li>
+                    <img src="img/atractivo2.png" alt="atra">
+                    <div class="title">Nombre del atractivo</div>
+                </li>
+            </ul>
+        </div>
     </main>
     <footer class="site-footer">
         <div class="footer-container">
@@ -294,7 +347,9 @@ https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css
             </ul>
         </div>
     </footer>
-
+    <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
     <script>
         new Splide('.splide', {
             type: 'loop',

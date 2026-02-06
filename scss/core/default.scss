@@ -14,3 +14,10 @@
 .non-white {
   filter: saturate(0%) invert(100%);
 }
+ .planifica-container{
+        background: linear-gradient(180deg, #254681 0%, #3F89DE 100%);
+        .planifica{
+                margin: 0 auto;
+                    top: -50px;
+        }
+    }

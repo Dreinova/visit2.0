@@ -1,10 +1,14 @@
 .atractivo {
     .banner {
-        height: calc(100vh - 120px);
+        height: calc(80vh - 120px);
         background-attachment: fixed;
         background-size: cover;
         background-repeat: no-repeat;
         width: 100%;
+        .container{
+            position: relative;
+            height: 100%;
+        }
 
         .text {
             position: absolute;
@@ -85,6 +89,10 @@
         margin: 0 auto;
         gap: 55px;
         padding: 127px 0;
+        .galeria,.info{
+            width: 50%;
+
+        }
 
     }
 
@@ -92,6 +100,12 @@
         display: flex;
         max-width: 580px;
         gap: 30px;
+        iframe{
+            width: 310px;
+            height: 310px;
+            border-radius: 50%;
+            overflow: hidden;
+        }
     }
 
     .galeria {
@@ -197,7 +211,7 @@
         position: relative;
         width: 1165px;
         height: 509px;
-        margin: 0 auto;
+        margin: 0 auto -170px;
 
         video {
             border-radius: 24px;
@@ -217,14 +231,15 @@
 
     .lugares {
         background: linear-gradient(180deg, #254681 0%, #3F89DE 100%);
-        padding: 30px 0 75px;
+        padding: 230px 0 75px;
 
         h4 {
             color: #FFF;
             font-weight: 800;
             font-size: 32px;
             text-align: center;
-            margin-bottom: 40px;
+            max-width: 470px;
+            margin: 0 auto 40px;
         }
 
         ul {
@@ -259,5 +274,8 @@ font-size: 16px;
                 }
             }
         }
+    }
+    .planifica{
+        margin: 80px auto;
     }
 }
